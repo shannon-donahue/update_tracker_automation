@@ -7,7 +7,7 @@ from googleapiclient.errors import HttpError
 from formatting.formatting import Formatter
 from docutils import get_creds, save_doc
 from datetime import date
-from additional_components.dropdowns import ENGINEER, QE, FORKED, DEPLOYED, IQETESTED, UITESTED, CCB, SC_UPDATED
+from additional_components.dropdowns import ENGINEER, QE, FORKED, CONFIGUPDATED, DEPLOYED, IQETESTED, UITESTED, CCB, SC_UPDATED
 
 
 # If modifying these scopes, delete the file token.json.
@@ -127,7 +127,7 @@ class GoogleSheet:
 
     def build_dropdowns(self, spreadsheet_id):
         requests = []
-        dropdowns = [ENGINEER, QE, FORKED, DEPLOYED, IQETESTED, UITESTED, CCB, SC_UPDATED]
+        dropdowns = [ENGINEER, QE, FORKED, CONFIGUPDATED, DEPLOYED, IQETESTED, UITESTED, CCB, SC_UPDATED]
 
         for dropdown in dropdowns:
             for phase in ["phase_one", "phase_two", "phase_three"]:

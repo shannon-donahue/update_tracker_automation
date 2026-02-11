@@ -23,7 +23,7 @@ ENGINEER = {
         'startColumnIndex': 5,
         'startRowIndex': 43,
         'endColumnIndex': 6,
-        'endRowIndex': 73
+        'endRowIndex': 75
     },
     "colors":{
         "---": DROPDOWN_GREY, 
@@ -63,7 +63,7 @@ QE = {
         'startColumnIndex': 6,
         'startRowIndex': 43,
         'endColumnIndex': 7,
-        'endRowIndex': 73
+        'endRowIndex': 75
     },
     "colors": {
         "---": DROPDOWN_GREY,
@@ -94,7 +94,7 @@ FORKED = {
         'startColumnIndex': 7,
         'startRowIndex': 43,
         'endColumnIndex': 8,
-        'endRowIndex': 73
+        'endRowIndex': 75
     },
     "colors": {
         "yes": DROPDOWN_SALMON,
@@ -124,7 +124,7 @@ SC_UPDATED = {
         'startColumnIndex': 8,
         'startRowIndex': 43,
         'endColumnIndex': 9,
-        'endRowIndex': 73
+        'endRowIndex': 75
     }, 
     "colors": {
         "Yes": DROPDOWN_GREEN,
@@ -135,27 +135,27 @@ SC_UPDATED = {
 
 DEPLOYED = {
     "values": ["Not Started", "In Progress", "Troubleshooting", "Done", "---"],
-    "column_letter": ["L", "M", "Q"],
+    "column_letter": ["M", "N", "R"],
     "phase_one": {
         'sheetId': 0,
-        'startColumnIndex': [11,12, 16],
+        'startColumnIndex': [12,13, 17],
         'startRowIndex': 6,
-        'endColumnIndex': [12, 13,17],
+        'endColumnIndex': [13, 14,18],
         'endRowIndex': 22
     },
     "phase_two": {
         'sheetId': 0,
-        'startColumnIndex': [11,12, 16],
+        'startColumnIndex': [12,13, 17],
         'startRowIndex': 24,
-        'endColumnIndex': [12, 13,17],
+        'endColumnIndex': [13, 14,18],
         'endRowIndex': 41
     },
     "phase_three": {
         'sheetId': 0,
-        'startColumnIndex': [11,12, 16],
+        'startColumnIndex': [12,13, 17],
         'startRowIndex': 43,
-        'endColumnIndex': [12, 13,17],
-        'endRowIndex': 73
+        'endColumnIndex': [13, 14,18],
+        'endRowIndex': 75
     },
     "colors": {
         "Not Started": DROPDOWN_SALMON, 
@@ -168,27 +168,27 @@ DEPLOYED = {
 
 IQETESTED = {
     "values": ["N/A", "Yes", "No", "---"],
-    "column_letter": "N",
+    "column_letter": "O",
     "phase_one": {
         'sheetId': 0,
-        'startColumnIndex': 13,
+        'startColumnIndex': 14,
         'startRowIndex': 6,
-        'endColumnIndex': 14,
+        'endColumnIndex': 15,
         'endRowIndex': 22
     },
     "phase_two": {
         'sheetId': 0,
-        'startColumnIndex': 13,
+        'startColumnIndex': 14,
         'startRowIndex': 24,
-        'endColumnIndex': 14,
+        'endColumnIndex': 15,
         'endRowIndex': 41
     },
     "phase_three": {
         'sheetId': 0,
-        'startColumnIndex': 13,
+        'startColumnIndex': 14,
         'startRowIndex': 43,
-        'endColumnIndex': 14,
-        'endRowIndex': 73
+        'endColumnIndex': 15,
+        'endRowIndex': 75
     }, 
     "colors": {
         "N/A": DROPDOWN_GREY_BLUE, 
@@ -200,27 +200,27 @@ IQETESTED = {
 
 UITESTED = {
     "values": ["N/A", "Not Started", "In Progress", "Troubleshooting", "Done", "---"],
-    "column_letter": ["O", "R"],
+    "column_letter": ["P", "S"],
     "phase_one": {
         'sheetId': 0,
-        'startColumnIndex': [14, 17],
+        'startColumnIndex': [15, 18],
         'startRowIndex': 6,
-        'endColumnIndex': [15, 18],
+        'endColumnIndex': [16, 19],
         'endRowIndex': 22
     },
     "phase_two": {
         'sheetId': 0,
-        'startColumnIndex': [14, 17],
+        'startColumnIndex': [15, 18],
         'startRowIndex': 24,
-        'endColumnIndex': [15, 18],
+        'endColumnIndex': [16, 19],
         'endRowIndex': 41
     },
     "phase_three": {
         'sheetId': 0,
-        'startColumnIndex': [14, 17],
+        'startColumnIndex': [15, 18],
         'startRowIndex': 43,
-        'endColumnIndex': [15, 18],
-        'endRowIndex': 73
+        'endColumnIndex': [16, 19],
+        'endRowIndex': 75
     },
     "colors": {
         "N/A": DROPDOWN_GREY_BLUE, 
@@ -234,31 +234,65 @@ UITESTED = {
 
 CCB = {
     "values": ["Awaiting CCB Approval", "Approved | SC Branch Needs Updating", "Done"],
-    "column_letter": "P",
+    "column_letter": "Q",
     "phase_one": {
         'sheetId': 0,
-        'startColumnIndex': 15,
+        'startColumnIndex': 16,
         'startRowIndex': 6,
-        'endColumnIndex': 16,
+        'endColumnIndex': 17,
         'endRowIndex': 22
     },
     "phase_two": {
         'sheetId': 0,
-        'startColumnIndex': 15,
+        'startColumnIndex': 16,
         'startRowIndex': 24,
-        'endColumnIndex': 16,
+        'endColumnIndex': 17,
         'endRowIndex': 41
     },
     "phase_three": {
         'sheetId': 0,
-        'startColumnIndex': 15,
+        'startColumnIndex': 16,
         'startRowIndex': 43,
-        'endColumnIndex': 16,
-        'endRowIndex': 73
+        'endColumnIndex': 17,
+        'endRowIndex': 75
     },
     "colors": {
         "Awaiting CCB Approval": DROPDOWN_YELLOW, 
         "Approved | SC Branch Needs Updating": DROPDOWN_BLUE, 
         "Done": DROPDOWN_GREEN
+    }
+}
+
+CONFIGUPDATED = {
+    "values": ["N/A", "Not Started", "In Progress", "Troubleshooting", "Done", "---"],
+    "column_letter": "L",
+    "phase_one": {
+        'sheetId': 0,
+        'startColumnIndex': 12,
+        'startRowIndex': 6,
+        'endColumnIndex': 13,
+        'endRowIndex': 22
+    },
+    "phase_two": {
+        'sheetId': 0,
+        'startColumnIndex': 12,
+        'startRowIndex': 24,
+        'endColumnIndex': 13,
+        'endRowIndex': 41
+    },
+    "phase_three": {
+        'sheetId': 0,
+        'startColumnIndex': 12,
+        'startRowIndex': 43,
+        'endColumnIndex': 13,
+        'endRowIndex': 75
+    },
+    "colors": {
+        "N/A": DROPDOWN_GREY_BLUE, 
+        "Not Started": DROPDOWN_SALMON, 
+        "In Progress": DROPDOWN_BLUE, 
+        "Troubleshooting": DROPDOWN_YELLOW, 
+        "Done": DROPDOWN_GREEN, 
+        "---": DROPDOWN_GREY
     }
 }
