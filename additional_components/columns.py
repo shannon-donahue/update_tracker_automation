@@ -76,13 +76,13 @@ COLUMNS = [
         "start": 12,
         "end": 13,
         "width": 162,
-    },   
+    },
     {
         "column": "N",
         "start": 13,
         "end": 14,
         "width": 162,
-    },
+    },   
     {
         "column": "O",
         "start": 14,
@@ -93,18 +93,24 @@ COLUMNS = [
         "column": "P",
         "start": 15,
         "end": 16,
-        "width": 180,
+        "width": 162,
     },
     {
         "column": "Q",
         "start": 16,
         "end": 17,
-        "width": 280,
+        "width": 180,
     },
     {
         "column": "R",
         "start": 17,
         "end": 18,
+        "width": 280,
+    },
+    {
+        "column": "S",
+        "start": 18,
+        "end": 19,
         "width": 180,
     }       
 ]

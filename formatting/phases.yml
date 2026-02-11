@@ -1,62 +1,62 @@
 phase_title:
   column_values: ["Risk", "Linked Deployment", "App/Service", 
                  "IMAGE","DIFF REPORT IMAGE TAG", "ENGINEER", "QE", 
-                 "Forked State?", "SC Branch Updated?", "SC IMAGE", "Insights Config Ref", "Deployed In FR Int?",
-                 "Deployed in FR Stage?", "IQE Stage Tested?", "Manual UI Testing Stage?",
+                 "Forked State?", "SC Branch Updated?", "SC IMAGE", "Insights Config Ref","Config Updated?",
+                 "Deployed In FR Int?", "Deployed in FR Stage?", "IQE Stage Tested?", "Manual UI Testing Stage?",
                  "CCB Approved/ SC Branch Updated?", "Deployed In FR Prod?\n(Use SC Image Tags)",
                  "Manual UI Testing Prod"]
   phases:
   - phase_one:
     title: "Phase One"
-    range: "Sheet1!A5:R5"
+    range: "Sheet1!A5:S5"
     cell_range: {
         'sheetId': 0,
         'startColumnIndex': 0,
         'startRowIndex': 4,
-        'endColumnIndex':18,
+        'endColumnIndex':19,
         'endRowIndex': 5
     }
-    column_range: "Sheet1!A6:R6"
+    column_range: "Sheet1!A6:S6"
     column_cell_range: {
         'sheetId': 0,
         'startColumnIndex': 0,
         'startRowIndex': 5,
-        'endColumnIndex':18,
+        'endColumnIndex':19,
         'endRowIndex': 6
     }
   - phase_two:
     title: "Phase Two"
-    range: "Sheet1!A23:R23"
+    range: "Sheet1!A23:S23"
     cell_range: {
         'sheetId': 0,
         'startColumnIndex': 0,
         'startRowIndex': 22,
-        'endColumnIndex':18,
+        'endColumnIndex':19,
         'endRowIndex': 23
     }
-    column_range: "Sheet1!A24:R24"
+    column_range: "Sheet1!A24:S24"
     column_cell_range: {
         'sheetId': 0,
         'startColumnIndex': 0,
         'startRowIndex': 23,
-        'endColumnIndex':18,
+        'endColumnIndex':19,
         'endRowIndex': 24
     }
   - phase_three:
     title: "Phase Three"
-    range: "Sheet1!A42:R42"
+    range: "Sheet1!A42:S42"
     cell_range: {
         'sheetId': 0,
         'startColumnIndex': 0,
         'startRowIndex': 41,
-        'endColumnIndex':18,
+        'endColumnIndex':19,
         'endRowIndex': 42
     }
-    column_range: "Sheet1!A43:R43"
+    column_range: "Sheet1!A43:S43"
     column_cell_range: {
         'sheetId': 0,
         'startColumnIndex': 0,
         'startRowIndex': 42,
-        'endColumnIndex':18,
+        'endColumnIndex':19,
         'endRowIndex': 43
     }

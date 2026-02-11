@@ -1,16 +1,16 @@
 title:
-  range: "Sheet1!A1:R2"
+  range: "Sheet1!A1:S2"
   value: ['Tenant Sync Report ({}/{}/{}) : <DIFF_REPORT_ULR>']
   cell_range: {
             'sheetId': 0,
             'startColumnIndex': 0,
             'startRowIndex': 0,
-            'endColumnIndex':18,
+            'endColumnIndex':19,
             'endRowIndex': 2
           }
 
 legend:
-  range: "Sheet1!A3:R3"
+  range: "Sheet1!A3:S3"
   value: ["🟩 - Low Risk - Updates are easy, and updates typically work out of the box.\n\n
           🟨 - Medium Risk - Updates are normally easy, but can impact other services if there is a falure.\n\n
           🟥 - High Risk - Updates need to be handled with care, and impact other services if there is a falure.\n\n
@@ -20,22 +20,22 @@ legend:
             'sheetId': 0,
             'startColumnIndex': 0,
             'startRowIndex': 2,
-            'endColumnIndex':18,
+            'endColumnIndex':19,
             'endRowIndex': 3
           }
 
 steps:
-  range: "Sheet1!A4:R4"
+  range: "Sheet1!A4:S4"
   value: [
     "", "", "", "", "", "Step 1:  Assignment", "", "Step 2:  Update SC Branch & Generate SC Image", 
-    "", "", "Step 3:  Update Deployment Configs", "Step 4:  Update INT & STAGE", "", "Step 5:  INT & STAGE Testing", 
+    "", "", "Step 3:  Update Deployment Configs", "", "Step 4:  Update INT & STAGE", "", "Step 5:  INT & STAGE Testing", 
     "", "Step 6:  CCB Approval", "Step 7:  Update PROD", "Step 8:  PROD Testing" 
     ]
   cell_range: {
             'sheetId': 0,
             'startColumnIndex': 0,
             'startRowIndex': 3,
-            'endColumnIndex':18,
+            'endColumnIndex':19,
             'endRowIndex': 4
           }
   merge_ranges:
@@ -62,15 +62,22 @@ steps:
           }
   - merge_range: {
             'sheetId': 0,
-            'startColumnIndex': 11,
+            'startColumnIndex': 10,
             'startRowIndex': 3,
-            'endColumnIndex':13,
+            'endColumnIndex':12,
             'endRowIndex': 4
           }
   - merge_range: {
             'sheetId': 0,
-            'startColumnIndex': 13,
+            'startColumnIndex': 12,
             'startRowIndex': 3,
-            'endColumnIndex':15,
+            'endColumnIndex':14,
+            'endRowIndex': 4
+          }
+  - merge_range: {
+            'sheetId': 0,
+            'startColumnIndex': 14,
+            'startRowIndex': 3,
+            'endColumnIndex':16,
             'endRowIndex': 4
           }
